@@ -12,7 +12,8 @@ profile.jpg                profile photo
 assets/style.css           shared styles for every page
 assets/site.js             shared behaviour; each feature runs only where its elements exist
 projects/*.html            one detail page per project, plus linkography-study.html for the research study
-                           and human-data.html for the human-data work
+                           and human-data.html for the human-data work, with work-samples.html (three worked
+                           samples on invented material; no client data)
 projects/img/              screenshots used on the detail pages
 ```
 

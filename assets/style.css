@@ -415,6 +415,37 @@ footer a { color: var(--muted); }
 .qa .a { margin: 0; color: var(--ink); font-family: var(--f-mono); font-size: 0.84rem; line-height: 1.7; white-space: pre-line; }
 .qa .note { margin: 0.4rem 0 0; color: var(--muted); font-size: 0.9rem; }
 
+/* Work samples */
+.sample-note { border: 1px dashed #3a3a42; border-radius: 12px; padding: 0.8rem 1rem; color: var(--muted); font-size: 0.92rem; max-width: 46rem; margin: 0 0 1.6rem; }
+.sample-note strong { color: var(--ink); font-weight: 600; }
+.sample { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem; align-items: start; margin-top: 1.6rem; }
+.sample + .code-label { margin-top: 2rem; }
+.table-wrap + .prose { margin-top: 1.4rem; }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.2rem 1.3rem; }
+.panel + .panel { margin-top: 1.2rem; }
+.panel h3 { margin: 0 0 0.8rem; font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+.panel p { margin: 0 0 0.7rem; color: var(--muted); font-size: 0.95rem; line-height: 1.65; }
+.panel p:last-child { margin-bottom: 0; }
+.panel p strong, .panel li strong { color: var(--ink); font-weight: 600; }
+.panel ul { margin: 0 0 0.7rem; padding-left: 1.1rem; color: var(--muted); font-size: 0.95rem; line-height: 1.6; display: grid; gap: 0.45rem; }
+.panel ul:last-child { margin-bottom: 0; }
+.panel q, .prose q { color: var(--ink); quotes: "\201C" "\201D"; }
+.turn { border-left: 2px solid var(--line); padding: 0.05rem 0 0.05rem 0.9rem; margin: 0 0 0.95rem; }
+.turn:last-child { margin-bottom: 0; }
+.turn.asst { border-left-color: var(--violet-2); }
+.turn .who { display: block; font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--violet-2); margin-bottom: 0.15rem; }
+.turn p { color: var(--ink); overflow-wrap: anywhere; }
+.verdict { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.9rem; }
+.verdict b { font-family: var(--f-mono); font-weight: 500; font-size: 1.2rem; color: var(--gold); }
+.verdict span { font-size: 0.86rem; }
+.log { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.15rem; font-family: var(--f-mono); font-size: 0.8rem; line-height: 1.6; color: var(--ink); }
+.log li { display: grid; grid-template-columns: 1.5rem 3.3rem minmax(0, 1fr); gap: 0.6rem; padding: 0.22rem 0.5rem; border-radius: 6px; }
+.log .n { color: var(--muted); text-align: right; }
+.log .k { color: var(--violet-2); }
+.log .t { overflow-wrap: anywhere; }
+.log .c { display: block; color: var(--pink); }
+.log .hit { background: rgba(240, 163, 163, 0.13); }
+
 .repo {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem; align-items: center;
   background: linear-gradient(135deg, #25252b 0%, #151518 60%, #0f0f12 100%);
@@ -436,7 +467,7 @@ footer a { color: var(--muted); }
   .nav a { padding: 0.4rem 0.55rem; font-size: 0.86rem; }
 }
 @media (max-width: 900px) {
-  .about, .connect, .d-cols { grid-template-columns: minmax(0, 1fr); }
+  .about, .connect, .d-cols, .sample { grid-template-columns: minmax(0, 1fr); }
   .tools { grid-template-columns: minmax(0, 1fr); }
   .decisions.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
