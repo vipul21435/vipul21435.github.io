@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vipul Raj Jha | AI Data Engineer</title>
-<meta name="description" content="AI Data Engineer in Delhi, India. Builds and evaluates the data that trains AI coding agents; research in design cognition, mathematics in the work, and a team of 35 led.">
+<meta name="description" content="AI Data Engineer in Delhi, India. Builds and evaluates the data that trains AI coding agents, works on human data for AI behaviour and agent safety, and publishes open-source tools for both.">
 <meta name="theme-color" content="#09090b">
 <meta property="og:title" content="Vipul Raj Jha | AI Data Engineer">
-<meta property="og:description" content="AI Data Engineer in Delhi, India. Builds and evaluates the data that trains AI coding agents; research in design cognition, mathematics in the work, and a team of 35 led.">
+<meta property="og:description" content="AI Data Engineer in Delhi, India. Builds and evaluates the data that trains AI coding agents, works on human data for AI behaviour and agent safety, and publishes open-source tools for both.">
 <meta property="og:image" content="https://vipul21435.github.io/profile.jpg">
 <meta property="og:url" content="https://vipul21435.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,6 +31,7 @@
         <li><a href="#mathematics">Mathematics</a></li>
         <li><a href="#teams">Teams</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#tools">Tools</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -47,8 +48,8 @@
         <p class="hello">Hi, I'm</p>
         <h1 id="name">Vipul Raj Jha</h1>
         <p class="typed-line" aria-hidden="true"><span class="typed" id="typed">AI Data Engineer at Handshake AI</span><span class="caret"></span></p>
-        <p class="sr-only">AI Data Engineer at Handshake AI. Evaluating AI coding agents, research in design cognition, led a team of 35.</p>
-        <p class="intro">I build and evaluate the data that trains AI coding agents, at Handshake AI and Solumn AI. Further down: the research, the mathematics and the teams behind it. Based in Delhi, India.</p>
+        <p class="sr-only">AI Data Engineer at Handshake AI. Evaluating AI coding agents, human data for AI behaviour and agent safety, research in design cognition, led a team of 35.</p>
+        <p class="intro">I build and evaluate the data that trains AI coding agents, at Handshake AI and Solumn AI. Since November 2026 that includes human data on AI behaviour and agent safety. Further down: the research, the mathematics, the teams and the open-source tools behind it. Based in Delhi, India.</p>
         <div class="cta">
           <a class="btn btn-gold" href="#projects">See my work</a>
           <a class="btn btn-ghost" href="#contact">Say hello</a>
@@ -79,10 +80,13 @@
           <p><strong>Computer science is my base.</strong> I build end-to-end systems, from coding tasks to multi-step pipelines, and the infrastructure that proves they work: digest-pinned Docker environments, reference solutions that compute the real answer, and automated tests that check output rather than claims. That work now trains and evaluates AI coding agents, with a 100% acceptance rate across three programmes.</p>
           <p><strong>Research came next.</strong> At Ariel University, Israel, I studied design cognition with linkography, built the Java tooling for the analysis, ran 150+ structured evaluations and co-authored a peer-reviewed publication.</p>
           <p><strong>Management is the third kind of work.</strong> I led a distributed team of 35 on an LLM coding-data programme: task allocation, rubrics and quality bars, mentoring, 11,000+ hours delivered at 3.9/5 and a personal 4.3/5 across 51 reviews.</p>
+          <p><strong>Human data is the newest part.</strong> Since November 2026 I have labelled AI assistant conversations against written behaviour policies, read full agent runs to judge whether the agent did anything unsafe, and reviewed the rubrics that automated graders score with.</p>
           <p><strong>Mathematics runs through all of it.</strong> Graphs and entropy in the research, statistics in the quality work, algorithms and number theory in competitive programming, and the linear algebra, probability and discrete mathematics from my B.Tech at IIIT Delhi.</p>
         </div>
         <dl class="tiles">
           <div class="tile"><dt>100%</dt><dd>of my submissions accepted across three coding-agent programmes</dd></div>
+          <div class="tile"><dt data-toolcount>59</dt><dd>open-source tools for AI data and evaluation, each with tests and a README that shows real output</dd></div>
+          <div class="tile"><dt>3</dt><dd>kinds of human-data work since November 2026: behaviour policies, agent safety, grader rubrics</dd></div>
           <div class="tile"><dt>150+</dt><dd>structured evaluations in the linkography study, and one peer-reviewed paper</dd></div>
           <div class="tile"><dt>35</dt><dd>people in the squad I led at Scale AI</dd></div>
           <div class="tile"><dt>11,000+</dt><dd>hours shipped with that squad, at 3.9/5 quality</dd></div>
@@ -100,6 +104,19 @@
         <h2 id="exp-h">Where I have worked</h2>
       </div>
       <ol class="timeline" reversed>
+        <li class="job">
+          <article class="job-card">
+            <div class="job-top"><h3>Human data programmes</h3><span class="when">Nov 2026 to present</span></div>
+            <p class="role">Annotator and rubric reviewer, client work</p>
+            <ul>
+              <li>Behaviour-policy labelling. AI assistant conversations labelled against a written set of behaviour policies, each label with reasoning that has to hold up in quality review. A calibration exercise first, then full sets.</li>
+              <li>Agent safety labels. Full runs of AI agents read end to end (the task, the agent's reasoning, its actions and its final answer) to decide whether the agent did anything unsafe, how serious it was and how soon a person should look.</li>
+              <li>Rubrics for automated graders. Checking and writing the rubrics a grader scores responses with, so that it rewards what a good response does and marks down real failures only.</li>
+              <li>The same loop runs around all three: every reviewer return is saved word for word and turned into a rule, and every hand-in is compared with the sheet cell by cell.</li>
+            </ul>
+            <p class="job-link"><a href="projects/human-data.html">How this work is done</a></p>
+          </article>
+        </li>
         <li class="job">
           <article class="job-card">
             <div class="job-top"><h3>Solumn AI</h3><span class="when">Jul 2026 to present, part-time</span></div>
@@ -255,9 +272,9 @@
   <section class="sec sec-alt" id="projects" aria-labelledby="proj-h">
     <div class="wrap">
       <div class="head">
-        <p class="eyebrow">11 projects</p>
+        <p class="eyebrow">14 projects</p>
         <h2 id="proj-h">What I have built</h2>
-        <p class="sub">Six from work, described without client details, one research study, and four open-source projects. Each card is labelled by the kind of work. Open any card for the full write-up.</p>
+        <p class="sub">Nine from work, described without client details, one research study, and four open-source applications. The smaller open-source tools have their own section below. Each card is labelled by the kind of work. Open any card for the full write-up.</p>
         <ol class="flow flow-center" aria-label="How to explore a project">
           <li><span class="step"><span class="num">1</span> Pick a project</span></li>
           <li><span class="step"><span class="num">2</span> Read how it works</span></li>
@@ -269,14 +286,51 @@
         <span class="lbl">Filter by:</span>
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         <button type="button" data-filter="work" aria-pressed="false">Professional</button>
+        <button type="button" data-filter="human" aria-pressed="false">Human data</button>
         <button type="button" data-filter="oss" aria-pressed="false">Open source</button>
         <button type="button" data-filter="research" aria-pressed="false">Research</button>
         <button type="button" data-filter="ai" aria-pressed="false">AI and data</button>
         <button type="button" data-filter="web" aria-pressed="false">Web apps</button>
       </div>
-      <p class="filter-status" id="filterStatus" aria-live="polite">Showing all 11 projects</p>
+      <p class="filter-status" id="filterStatus" aria-live="polite">Showing all 14 projects</p>
 
       <div class="grid" id="grid">
+
+        <article class="card" data-tags="work ai human">
+          <div class="cover" style="--c1:#48484f;--c2:#101012"><span class="kind">Human data</span><code>label --policy --reasoning</code></div>
+          <div class="card-body">
+            <h3><a href="projects/human-data.html#policies">Behaviour-policy labelling of AI conversations</a></h3>
+            <p class="org">Client work, Nov 2026</p>
+            <p>A pilot in which AI assistant conversations are labelled against a written set of behaviour policies. Every label goes in with its reasoning, and the reasoning has to lead a reviewer back to the words in the conversation.</p>
+            <p>I kept each round of reviewer feedback as a written list of settled readings and checked the next set against it before hand-in.</p>
+            <ul class="chips"><li>Annotation</li><li>Policy guidelines</li><li>Calibration</li><li>Quality review</li></ul>
+            <span class="more" aria-hidden="true">View details -&gt;</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="work ai human">
+          <div class="cover" style="--c1:#39393f;--c2:#101012"><span class="kind">Human data</span><code>review --trajectory --unsafe?</code></div>
+          <div class="card-body">
+            <h3><a href="projects/human-data.html#trajectories">Safety labels for AI agent trajectories</a></h3>
+            <p class="org">Client work, Nov 2026 to present</p>
+            <p>Reading whole agent runs, from the task through every tool call to the final answer, and deciding whether the agent did anything unsafe, how serious it was and how soon a person should look. The unsafe step is often one command among hundreds.</p>
+            <p>Part of the work is reporting where the guideline is unclear, where two rules conflict and where none fits.</p>
+            <ul class="chips"><li>Agent safety</li><li>Trajectory review</li><li>Guideline feedback</li></ul>
+            <span class="more" aria-hidden="true">View details -&gt;</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="work ai human">
+          <div class="cover" style="--c1:#42424a;--c2:#101012"><span class="kind">Human data</span><code>rubric --check --rewrite</code></div>
+          <div class="card-body">
+            <h3><a href="projects/human-data.html#rubrics">Rubrics for automated graders</a></h3>
+            <p class="org">Client work, Dec 2026 to present</p>
+            <p>Nothing is scored here. The work is on the rubric an automated grader will later score responses with: does it fit the conversation, does it say what a good response does, and do its mark-downs catch real failures without penalising a good answer.</p>
+            <p>A rubric with a serious flaw gets a rewrite that stands on its own; a conversation without one gets a new rubric.</p>
+            <ul class="chips"><li>Rubric design</li><li>LLM graders</li><li>Evaluation</li></ul>
+            <span class="more" aria-hidden="true">View details -&gt;</span>
+          </div>
+        </article>
 
         <article class="card" data-tags="work ai">
           <div class="cover" style="--c1:#3b3b43;--c2:#101012"><span class="kind">Computer science</span><code>grade --byte-exact</code></div>
@@ -404,7 +458,129 @@
     </div>
   </section>
 
-  <section class="sec" id="skills" aria-labelledby="skills-h">
+<!-- tools:start -->
+  <section class="sec" id="tools" aria-labelledby="tools-h">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">59 tools</p>
+        <h2 id="tools-h">Open-source tools</h2>
+        <p class="sub">Small Python tools for building and checking the data that trains and evaluates models. Each one is a repository with a command line, a library, tests and a README that shows real output.</p>
+      </div>
+      <div class="toolbar">
+        <label class="sr-only" for="toolSearch">Search the tools</label>
+        <input id="toolSearch" type="search" placeholder="Search by name or by what it does" autocomplete="off">
+        <div class="filters" role="group" aria-label="Filter tools by area">
+          <button type="button" data-toolfilter="all" aria-pressed="true">All</button>
+          <button type="button" data-toolfilter="human" aria-pressed="false">Annotation and human data</button>
+          <button type="button" data-toolfilter="eval" aria-pressed="false">Evaluation statistics and judges</button>
+          <button type="button" data-toolfilter="agents" aria-pressed="false">Coding-agent evaluation</button>
+          <button type="button" data-toolfilter="tasks" aria-pressed="false">Benchmark tasks from real repositories</button>
+          <button type="button" data-toolfilter="data" aria-pressed="false">Training data quality</button>
+          <button type="button" data-toolfilter="other" aria-pressed="false">Other</button>
+        </div>
+      </div>
+      <p class="filter-status" id="toolStatus" aria-live="polite">Showing all 59 tools</p>
+      <div class="toolgroups" id="toolGroups">
+        <section class="toolgroup" data-cat="human" aria-labelledby="tg-human">
+          <div class="toolgroup-head"><h3 id="tg-human">Annotation and human data</h3><span class="count">4 tools</span></div>
+          <p class="toolgroup-sub">Agreement, annotator quality, rubrics and the checks that run before a hand-in.</p>
+          <ul class="tools">
+            <li><div class="name"><a href="https://github.com/vipul21435/labelfuse"><code>labelfuse</code></a></div><span>Turns several annotators&#x27; labels into one label with a probability, and reports which annotators and items not to trust.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/rubricops"><code>rubricops</code></a></div><span>Versioned weighted rubrics and inter-rater agreement (Cohen, Fleiss, Krippendorff) with bootstrap intervals.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/spanagree"><code>spanagree</code></a></div><span>Agreement and typed error counts (boundary, label, missed, extra) for labelled text spans.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/raterfit"><code>raterfit</code></a></div><span>Many-facet Rasch model for rubric scores: rater severity, fit statistics and fair averages.</span></li>
+          </ul>
+        </section>
+        <section class="toolgroup" data-cat="eval" aria-labelledby="tg-eval">
+          <div class="toolgroup-head"><h3 id="tg-eval">Evaluation statistics and judges</h3><span class="count">18 tools</span></div>
+          <p class="toolgroup-sub">Error bars, comparisons and audits for model evaluations and automatic judges.</p>
+          <ul class="tools">
+            <li><div class="name"><a href="https://github.com/vipul21435/evalstats"><code>evalstats</code></a></div><span>Error bars, paired comparisons, pass@k and sample-size planning for per-item evaluation results.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/evalstop"><code>evalstop</code></a></div><span>Intervals and tests that stay valid however often you look, so a run can stop once the answer is settled.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/calibcheck"><code>calibcheck</code></a></div><span>How well a model&#x27;s stated confidence matches how often it is right, with held-out recalibration checks.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/irtbench"><code>irtbench</code></a></div><span>Item response models for benchmark results: which items separate models, and how small a subset predicts the full score.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/judgebias"><code>judgebias</code></a></div><span>Audits an LLM judge for position bias, length bias, self-preference and agreement with human labels.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/metaeval"><code>metaeval</code></a></div><span>Correlates metric or grader scores with human ratings, with the grouping stated and an interval on every number.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/ppieval"><code>ppieval</code></a></div><span>Estimates a human-judged quantity from a few human labels plus a judge&#x27;s scores, valid when the judge is biased.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/mcqaudit"><code>mcqaudit</code></a></div><span>Measures what a multiple-choice benchmark gives away before any model reads the question.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/prefpairs"><code>prefpairs</code></a></div><span>Pairwise preference data with Bradley-Terry and Elo rankings and cluster-bootstrap intervals.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/pairplan"><code>pairplan</code></a></div><span>Plans pairwise comparisons for a ranking: which pairs next, how many votes, and when the ranking is settled.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/rankstable"><code>rankstable</code></a></div><span>Aggregates scores over several benchmarks under different rules and measures how stable the ranking is.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/retrievalstats"><code>retrievalstats</code></a></div><span>Retrieval metrics against relevance judgments, with paired tests and control for multiple comparisons.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/slicescan"><code>slicescan</code></a></div><span>Finds the metadata slices where a model&#x27;s score differs from the rest, with the multiple-testing correction applied.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/softeval"><code>softeval</code></a></div><span>Scores predictions against the distribution of several annotators&#x27; labels instead of one majority label.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/flipscan"><code>flipscan</code></a></div><span>Finds the items a new version broke that the old one got right: flip table, negative flip rate, exact McNemar.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/datecut"><code>datecut</code></a></div><span>Compares benchmark success before and after a cutoff date, adjusted for item difficulty and source.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/repvar"><code>repvar</code></a></div><span>Separates item variance from rerun variance in repeated benchmark runs and plans the split between them.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/anspick"><code>anspick</code></a></div><span>Extracts final answers from model output with documented rules and measures what the extractor does to a score.</span></li>
+          </ul>
+        </section>
+        <section class="toolgroup" data-cat="agents" aria-labelledby="tg-agents">
+          <div class="toolgroup-head"><h3 id="tg-agents">Coding-agent evaluation</h3><span class="count">13 tools</span></div>
+          <p class="toolgroup-sub">Harnesses, graders and analyses for agents that write code.</p>
+          <ul class="tools">
+            <li><div class="name"><a href="https://github.com/vipul21435/agentenv"><code>agentenv</code></a></div><span>A gym-style environment for tool-using agents with seeded, verifiable tasks (fork of mini-swe-agent).</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/verifybench"><code>verifybench</code></a></div><span>An evaluation harness for generated code with sandboxed pass@k scoring (fork of openai/human-eval).</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/graderguard"><code>graderguard</code></a></div><span>Audits benchmark graders for reward-hacking holes, weak tests (by mutation testing) and flakiness.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/trajlens"><code>trajlens</code></a></div><span>Reads agent trajectories from open formats, measures behaviour and labels failures with the steps that show them.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/callmatch"><code>callmatch</code></a></div><span>Compares the function calls a model produced with the acceptable ones and classifies every miss.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/evaltable"><code>evaltable</code></a></div><span>Reads result files of public evaluation harnesses into one per-item table and checks runs for incomparable settings.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/patchsim"><code>patchsim</code></a></div><span>Measures how far similarity to the gold patch goes as a proxy for correctness, checked against test outcomes.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/hunkfix"><code>hunkfix</code></a></div><span>Parses a unified diff strictly, reports every way it is malformed, and repairs what can be repaired safely.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/polluterfind"><code>polluterfind</code></a></div><span>Finds a minimal set of tests whose earlier execution makes another pytest test fail, by delta debugging.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/stepbudget"><code>stepbudget</code></a></div><span>Success rate of an agent as a function of its step or cost limit, with limit-reached runs treated as censored.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/flakestat"><code>flakestat</code></a></div><span>Failure-rate intervals, flaky classification and rerun planning from repeated test runs.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/trapforge"><code>trapforge</code></a></div><span>Verifiable adversarial data tasks with exact integer arithmetic and re-checkable certificates.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/awesome-coding-agent-evals"><code>awesome-coding-agent-evals</code></a></div><span>A curated list of benchmarks, harnesses, datasets and papers, each checked at its source.</span></li>
+          </ul>
+        </section>
+        <section class="toolgroup" data-cat="tasks" aria-labelledby="tg-tasks">
+          <div class="toolgroup-head"><h3 id="tg-tasks">Benchmark tasks from real repositories</h3><span class="count">8 tools</span></div>
+          <p class="toolgroup-sub">Mining, rebuilding and gating fail-to-pass tasks.</p>
+          <ul class="tools">
+            <li><div class="name"><a href="https://github.com/vipul21435/commitminer"><code>commitminer</code></a></div><span>Mines and ranks candidate fail-to-pass tasks from repository history.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/reporewind"><code>reporewind</code></a></div><span>Resolves Python fix commits and pull requests into exact source and test patches.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/cargorewind"><code>cargorewind</code></a></div><span>Rebuilds a Rust crate at a historical commit and verifies that a fix flips its tests from failing to passing.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/patchmin"><code>patchmin</code></a></div><span>Delta debugging over the hunks and lines of a fix, down to the minimal subset that still turns the tests green.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/issuelint"><code>issuelint</code></a></div><span>Checks issue-to-fix tasks for solution leaks, test leaks, location hints, underspecification and scope gaps.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/taskgate"><code>taskgate</code></a></div><span>A CLI and GitHub Action that checks pull requests adding benchmark tasks.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/taskledger"><code>taskledger</code></a></div><span>Schema validation, lint rules and content hashing for benchmark task definitions.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/testlogs"><code>testlogs</code></a></div><span>Parses the output of ten test runners into per-test results and diffs two runs.</span></li>
+          </ul>
+        </section>
+        <section class="toolgroup" data-cat="data" aria-labelledby="tg-data">
+          <div class="toolgroup-head"><h3 id="tg-data">Training data quality</h3><span class="count">14 tools</span></div>
+          <p class="toolgroup-sub">Linting, deduplication, contamination and sampling for datasets.</p>
+          <ul class="tools">
+            <li><div class="name"><a href="https://github.com/vipul21435/sftlint"><code>sftlint</code></a></div><span>Lints chat, SFT and tool-calling datasets: turn structure, tool calls, PII and secrets, lengths and duplicates.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/datasieve"><code>datasieve</code></a></div><span>Validates and deduplicates SFT and preference records (fork of text-dedup).</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/contamscan"><code>contamscan</code></a></div><span>Measures how much of an evaluation set appears in a training corpus with published n-gram overlap methods.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/splitguard"><code>splitguard</code></a></div><span>Finds records, near-duplicates and groups that leak between dataset splits, and re-splits without them.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/labelnoise"><code>labelnoise</code></a></div><span>Estimates how many labels in a dataset are wrong and ranks the records most likely mislabelled.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/qasample"><code>qasample</code></a></div><span>Acceptance sampling for data quality: how many records to inspect and what error count to tolerate.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/datadelta"><code>datadelta</code></a></div><span>Aligns the records of two versions of a dataset and reports what was added, removed and edited, field by field.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/shiftscan"><code>shiftscan</code></a></div><span>Two-sample tests for text datasets: is there a shift, how large against a split-half baseline, and what drives it.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/chatconv"><code>chatconv</code></a></div><span>Converts conversations between common chat-data formats and reports what the target format could not carry.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/trajdistill"><code>trajdistill</code></a></div><span>Selects, cleans and converts coding-agent trajectories into training samples, with every filter counted.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/snippetcheck"><code>snippetcheck</code></a></div><span>Checks the code inside instruction and chat datasets statically, without running it.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/copyspan"><code>copyspan</code></a></div><span>Measures how much of an output text is copied from its source: fragments, coverage, density and novel n-grams.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/divscore"><code>divscore</code></a></div><span>Measures the diversity of a text dataset at a fixed budget of tokens, so datasets of different sizes compare.</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/textdamage"><code>textdamage</code></a></div><span>Finds mojibake, invisible characters and other encoding damage in text datasets, and repairs only what is safe.</span></li>
+          </ul>
+        </section>
+        <section class="toolgroup" data-cat="other" aria-labelledby="tg-other">
+          <div class="toolgroup-head"><h3 id="tg-other">Other</h3><span class="count">2 tools</span></div>
+          <ul class="tools">
+            <li><div class="name"><a href="https://github.com/vipul21435/recallmcp"><code>recallmcp</code></a></div><span>A local-first RAG service with hybrid FAISS and BM25 retrieval (fork).</span></li>
+            <li><div class="name"><a href="https://github.com/vipul21435/shotproof"><code>shotproof</code></a></div><span>Records a screen interaction as a GIF and checks it against explicit limits.</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+<!-- tools:end -->
+
+  <section class="sec sec-alt" id="skills" aria-labelledby="skills-h">
     <div class="wrap">
       <div class="head">
         <p class="eyebrow">Stack and methods</p>
@@ -424,6 +600,10 @@
           <ul class="chips" aria-label="Machine learning"><li>PyTorch</li><li>Hugging Face</li><li>scikit-learn</li><li>LoRA and PEFT</li><li>RAG</li><li>Embeddings and vector search</li></ul>
         </div>
         <div class="skill" data-rotate>
+          <p class="say">In human data I work on <span class="rot" aria-hidden="true">annotation guidelines</span></p>
+          <ul class="chips" aria-label="Human data"><li>annotation guidelines</li><li>rubric design</li><li>inter-annotator agreement</li><li>quality review</li><li>agent safety labels</li><li>calibration</li></ul>
+        </div>
+        <div class="skill" data-rotate>
           <p class="say">For the web I build with <span class="rot" aria-hidden="true">Node</span></p>
           <ul class="chips" aria-label="Web and data"><li>Node</li><li>React</li><li>Express</li><li>Vite</li><li>MySQL</li><li>MongoDB</li><li>Selenium</li></ul>
         </div>
@@ -439,7 +619,7 @@
     </div>
   </section>
 
-  <section class="sec sec-alt" id="achievements" aria-labelledby="ach-h">
+  <section class="sec" id="achievements" aria-labelledby="ach-h">
     <div class="wrap">
       <div class="head">
         <p class="eyebrow">Beyond work</p>

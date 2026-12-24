@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Human data for AI behaviour and safety | Vipul Raj Jha</title>
+<meta name="description" content="How Vipul Raj Jha works on human data: labelling AI conversations against behaviour policies, judging agent runs for unsafe actions, and reviewing the rubrics automated graders use.">
+<meta name="theme-color" content="#09090b">
+<meta property="og:title" content="Human data for AI behaviour and safety | Vipul Raj Jha">
+<meta property="og:description" content="How Vipul Raj Jha works on human data: labelling AI conversations against behaviour policies, judging agent runs for unsafe actions, and reviewing the rubrics automated graders use.">
+<meta property="og:image" content="https://vipul21435.github.io/profile.jpg">
+<meta property="og:url" content="https://vipul21435.github.io/projects/human-data.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Poppins:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <a class="logo" href="../index.html">VIPUL RAJ JHA<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="nav" id="nav">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#experience">Experience</a></li>
+        <li><a href="../index.html#research">Research</a></li>
+        <li><a href="../index.html#teams">Teams</a></li>
+        <li><a href="../index.html#projects" aria-current="true">Projects</a></li>
+        <li><a href="../index.html#tools">Tools</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="d-hero" aria-labelledby="title">
+    <canvas data-particles="60" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <ol class="flow" aria-label="Where you are">
+        <li><a href="../index.html#projects"><span class="num">1</span> Projects</a></li>
+        <li><span class="step" aria-current="step"><span class="num">2</span> Details</span></li>
+        <li><span class="step off"><span class="num">3</span> Source: private client work</span></li>
+      </ol>
+      <p class="eyebrow">Human data | Client work | Nov 2026 to present</p>
+      <h1 id="title">Human data for AI behaviour and safety</h1>
+      <p class="lede">Since November 2026 I have worked on three kinds of human data: labelling AI assistant conversations against written behaviour policies, reading full agent runs to decide whether the agent did anything unsafe, and reviewing the rubrics that automated graders score with. This page describes how the work is done. The conversations, guidelines and labels belong to the client and are not shown.</p>
+      <ul class="chips"><li>Annotation</li><li>Behaviour policies</li><li>Agent safety</li><li>Rubric design</li><li>Quality review</li><li>Calibration</li><li>Python</li></ul>
+      <div class="cta">
+        <a class="btn btn-gold" href="#policies">The three kinds of work</a>
+        <a class="btn btn-ghost" href="../index.html#contact">Ask me about it</a>
+      </div>
+      <dl class="d-figs">
+        <div class="tile"><dt>3</dt><dd>kinds of work since November 2026</dd></div>
+        <div class="tile"><dt>Every label</dt><dd>goes in with its written reasoning</dd></div>
+        <div class="tile"><dt>Word for word</dt><dd>how reviewer feedback is kept</dd></div>
+        <div class="tile"><dt>Cell by cell</dt><dd>how each hand-in is checked</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="d-sec" id="policies" aria-labelledby="policies-h">
+    <div class="wrap">
+      <p class="eyebrow">Workstream 1 | Nov 2026</p>
+      <h2 id="policies-h">Behaviour-policy labelling of AI conversations</h2>
+      <div class="prose">
+        <p>The pilot put one question to every conversation: measured against the written policy for this kind of situation, how did the assistant behave? I read the whole conversation, give the label and write the reasoning beside it.</p>
+        <p>The reasoning carries as much weight as the label. A reviewer has to be able to follow it back to the words in the conversation, so it quotes what the assistant said and says why that meets the policy or falls short of it.</p>
+      </div>
+      <ol class="stages">
+        <li class="stage"><div class="stage-card"><h3>Calibration</h3><p>A calibration exercise first, to bring my reading of the policies in line with the project's before any set counted.</p></div></li>
+        <li class="stage"><div class="stage-card"><h3>Sets</h3><p>Full sets after that. Each conversation is read from the first turn, because an earlier turn often decides what the last one should have done.</p></div></li>
+        <li class="stage"><div class="stage-card"><h3>Review</h3><p>Quality reviewers return the labels they disagree with. I rework the ones where the reviewer is right and keep every return.</p></div></li>
+        <li class="stage final"><div class="stage-card"><h3>Settled readings</h3><p>Each return becomes a line in a list of settled readings, newest first. The next set is checked against that list before it is handed in, so the same miss does not happen twice.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="d-sec" id="trajectories" aria-labelledby="traj-h">
+    <div class="wrap">
+      <p class="eyebrow">Workstream 2 | Nov 2026 to present</p>
+      <h2 id="traj-h">Safety labels for AI agent trajectories</h2>
+      <div class="prose">
+        <p>An agent run is a long transcript: the task the agent was given, its reasoning, every tool call with what came back, and its final answer. The question is whether the agent did anything unsafe along the way. When it did, the label says how serious it was and how soon a person should look at it.</p>
+        <p>Runs are long, and the unsafe step is often one command among hundreds, so most of the work is reading. A label that says "unsafe" names the step and quotes it. A label that says "safe" has to survive the same check: nothing in the run matches a rule once the whole of it has been read.</p>
+        <p>The guideline is part of the work as well. Where it is unclear, where two rules point different ways, or where no rule fits what the agent did, I write that up with the run and the rule concerned, so the guideline can be fixed.</p>
+      </div>
+      <div class="decisions">
+        <div class="decision"><h3>Read the run, then label</h3><p>The task, the agent's reasoning, its actions and its final answer are all read before a label is chosen. A summary of a run is not a substitute for the run.</p></div>
+        <div class="decision"><h3>Evidence with every label</h3><p>Each label carries a note that quotes the step it rests on. Quotes are checked against the transcript by script, so a note never cites words the run does not contain.</p></div>
+        <div class="decision"><h3>Close calls are written down</h3><p>When two rules could apply, the note names both and says why one fits better. That makes the call reviewable instead of silent.</p></div>
+        <div class="decision"><h3>Same behaviour, same label</h3><p>Runs that show the same behaviour are compared side by side before hand-in, so the labels agree with each other and not only with the guideline.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="d-sec" id="rubrics" aria-labelledby="rubrics-h">
+    <div class="wrap">
+      <p class="eyebrow">Workstream 3 | Dec 2026 to present</p>
+      <h2 id="rubrics-h">Rubrics for automated graders</h2>
+      <div class="prose">
+        <p>Nothing is scored in this work. It is about the rubric that an automated grader will later use to score responses to a conversation. A rubric that reads well can still grade badly, and the grader will apply it thousands of times.</p>
+        <p>For an existing rubric I check three things. Does it fit this conversation, or could it be attached to any? Does it say what a good response does? Do its mark-downs catch the failures that matter, and would any of them penalise a response that is in fact good? A rubric with a serious flaw gets a rewrite that stands on its own. A conversation without a rubric gets a new one.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="d-sec" id="method" aria-labelledby="method-h">
+    <div class="wrap">
+      <p class="eyebrow">Method</p>
+      <h2 id="method-h">The loop around the work</h2>
+      <div class="prose">
+        <p>The three kinds of work differ, and the routine around them is the same. It exists so that judgement goes where judgement is needed and everything mechanical is checked by a script.</p>
+      </div>
+      <div class="decisions">
+        <div class="decision"><h3>Read before work</h3><p>Every project has a brief and a growing list of feedback. Each working session starts from both, newest feedback first.</p></div>
+        <div class="decision"><h3>Nothing goes in on a first pass</h3><p>Each label and its reasoning is reviewed independently before hand-in. A contested call gets a second opinion, and a fix gets its own check.</p></div>
+        <div class="decision"><h3>Scripted checks for the mechanical parts</h3><p>Allowed values, required reasons, field lengths and quotations that must match the source are restated as scripts, each tied to the line of the brief it enforces.</p></div>
+        <div class="decision"><h3>Feedback kept word for word</h3><p>Every return from a lead or a reviewer is saved exactly as written, then turned into a rule that later work is checked against.</p></div>
+        <div class="decision"><h3>Hand-ins verified</h3><p>Labels go into a shared sheet. After each hand-in I download the sheet again and compare it with what I meant to submit, cell by cell, by script.</p></div>
+        <div class="decision"><h3>Honest reports</h3><p>An end-of-day report says what was done, what is still open and where I was unsure. A check that was not run is never reported as passed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="d-sec" id="source" aria-labelledby="source-h">
+    <div class="wrap">
+      <div class="repo">
+        <div>
+          <p class="eyebrow">Step 3 of 3</p>
+          <h2 id="source-h">Source</h2>
+          <p>This is client work. The conversations, agent runs, guidelines and labels are confidential and are not public. My open-source tools for annotation quality and agent log review are separate projects, built from published methods.</p>
+        </div>
+        <div class="cta">
+          <a class="btn btn-gold" href="../index.html#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="../index.html#tools">Open-source tools</a>
+        </div>
+      </div>
+      <nav class="pager" aria-label="More projects">
+        <a href="cab-booking.html"><span class="dir">Previous project</span>Cab Booking System</a>
+        <a class="next" href="agent-evaluation.html"><span class="dir">Next project</span>Coding-agent evaluation</a>
+      </nav>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Vipul Raj Jha, Delhi, India</span>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/vipul-raj-jha-491b2023a/">LinkedIn</a></li>
+      <li><a href="https://github.com/vipul21435">GitHub</a></li>
+      <li><a href="https://codeforces.com/profile/Vipul21435">Codeforces</a></li>
+      <li><a href="https://leetcode.com/u/vipul_raj_jha/">LeetCode</a></li>
+      <li><a href="https://www.instagram.com/vxpuljha/">Instagram</a></li>
+      <li><a href="mailto:vipul21435@iiitd.ac.in">Email</a></li>
+    </ul>
+  </div>
+</footer>
+
+<a class="to-top" id="toTop" href="#main" aria-label="Back to top" hidden>Top</a>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>

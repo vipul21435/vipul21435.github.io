@@ -70,6 +70,7 @@
     var roles = [
       "AI Data Engineer at Handshake AI",
       "Evaluating AI coding agents",
+      "Human data for AI behaviour and safety",
       "Research in design cognition",
       "Led a team of 35"
     ];
@@ -111,11 +112,11 @@
   var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll(".card")) : [];
   var filterStatus = byId("filterStatus");
   if (grid && filterStatus) {
-    var names = { work: "professional", oss: "open-source", research: "research", ai: "AI and data", web: "web app" };
-    document.querySelectorAll(".filters button").forEach(function (btn) {
+    var names = { work: "professional", human: "human-data", oss: "open-source", research: "research", ai: "AI and data", web: "web app" };
+    document.querySelectorAll("#projects .filters button").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var f = btn.getAttribute("data-filter");
-        document.querySelectorAll(".filters button").forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+        document.querySelectorAll("#projects .filters button").forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
         var n = 0;
         cards.forEach(function (card) {
           var show = f === "all" || card.getAttribute("data-tags").split(" ").indexOf(f) > -1;
@@ -125,6 +126,44 @@
         filterStatus.textContent = f === "all" ? "Showing all " + n + " projects" : "Showing " + n + " " + names[f] + " projects";
       });
     });
+  }
+
+  // Tools catalogue: a text search and an area filter over the same list.
+  var toolGroups = byId("toolGroups");
+  var toolStatus = byId("toolStatus");
+  if (toolGroups && toolStatus) {
+    var toolSearch = byId("toolSearch");
+    var groups = Array.prototype.slice.call(toolGroups.querySelectorAll(".toolgroup"));
+    var toolBtns = Array.prototype.slice.call(document.querySelectorAll("[data-toolfilter]"));
+    var toolTotal = toolGroups.querySelectorAll(".tools li").length;
+    var area = "all";
+    var applyTools = function () {
+      var words = toolSearch ? toolSearch.value.trim().toLowerCase().split(/\s+/).filter(Boolean) : [];
+      var shown = 0;
+      groups.forEach(function (g) {
+        var inArea = area === "all" || g.getAttribute("data-cat") === area;
+        var n = 0;
+        g.querySelectorAll(".tools li").forEach(function (li) {
+          var text = li.textContent.toLowerCase();
+          var hit = inArea && words.every(function (w) { return text.indexOf(w) > -1; });
+          li.hidden = !hit;
+          if (hit) n++;
+        });
+        g.hidden = n === 0;
+        shown += n;
+      });
+      toolStatus.textContent = shown === toolTotal ? "Showing all " + shown + " tools"
+        : shown === 0 ? "No tool matches. Try a shorter search."
+        : "Showing " + shown + " of " + toolTotal + " tools";
+    };
+    toolBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        area = btn.getAttribute("data-toolfilter");
+        toolBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+        applyTools();
+      });
+    });
+    if (toolSearch) toolSearch.addEventListener("input", applyTools);
   }
 
   // 3D tilt on project cards for mouse users.

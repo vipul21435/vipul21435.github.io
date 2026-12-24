@@ -7,11 +7,12 @@ Plain HTML, CSS and a little vanilla JavaScript. No build step, no framework, no
 ## Layout
 
 ```
-index.html                 home page: about, experience, research, mathematics, teams, projects, skills, contact
+index.html                 home page: about, experience, research, mathematics, teams, projects, tools, skills, contact
 profile.jpg                profile photo
 assets/style.css           shared styles for every page
 assets/site.js             shared behaviour; each feature runs only where its elements exist
 projects/*.html            one detail page per project, plus linkography-study.html for the research study
+                           and human-data.html for the human-data work
 projects/img/              screenshots used on the detail pages
 ```
 
@@ -20,6 +21,10 @@ projects/img/              screenshots used on the detail pages
 1. A card in the Projects section on the home page.
 2. The project's detail page: what it does, how it works stage by stage, the engineering decisions, tests and CI, and how to run it.
 3. The GitHub repository, linked at the end of each detail page. Work done for clients has no public repository, so those pages end with a way to get in touch; the research study ends with the published paper.
+
+## Tools catalogue
+
+The Tools section on the home page lists every open-source tool with a one-line description, grouped by area. It is plain HTML between the `tools:start` and `tools:end` comments; the search box and the area buttons only hide and show list items, so the list reads the same without JavaScript.
 
 ## Contact form
 
